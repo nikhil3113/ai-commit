@@ -44,6 +44,7 @@
     "@types/node": "^26.1.1"
   },
   "dependencies": {
-    "@clack/prompts": "^1.7.0"
+    "@clack/prompts": "^1.7.0",
+    "@nikhil_31/ai-commit": "^1.2.0"
   }
 }
